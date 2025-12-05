@@ -1,0 +1,2 @@
+## When Python finds init.py in a folder, it treats the folder as a package and enables us to use package-style imports.
+## Without init.py, Python may not recognize the folder as a package, which could break imports in the codebase.
